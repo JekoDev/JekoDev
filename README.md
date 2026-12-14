@@ -19,6 +19,8 @@ I enjoy solving problems that don't have obvious solutions, experimenting with n
 - **Foxy Loop** – A creative fullstack application
 - **EasyFlow** – A software development project
 - **PflegeApp** – A native Android application built with Kotlin, Jetpack Compose and Room
+- **UCS** - Own programming language that translates in every language
+- **Squirrel** - Open Source Warehouse Software with local AI Support
 
 ### 🌐 Portfolio
 
