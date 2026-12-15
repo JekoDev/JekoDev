@@ -17,7 +17,7 @@ I enjoy solving problems that don't have obvious solutions, experimenting with n
 
 - **Forge** – An experimental agentic AI development system
 - **Foxy Loop** – Own DAW for music production
-- **EasyFlow** – A software development project
+- **EasyFlow** – A framework for Unity Games with tons of features across a node programming graph
 - **PflegeApp** – A native Android application built with Kotlin, Jetpack Compose and Room
 - **UCS** - Own programming language that translates in every language
 - **Squirrel** - Open Source Warehouse Software with local AI Support
